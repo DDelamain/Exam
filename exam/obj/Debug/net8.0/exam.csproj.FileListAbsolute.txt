@@ -1,0 +1,14 @@
+D:\Users\dando\Desktop\IT\C#\25.11\exam\bin\Debug\net8.0\exam.exe
+D:\Users\dando\Desktop\IT\C#\25.11\exam\bin\Debug\net8.0\exam.deps.json
+D:\Users\dando\Desktop\IT\C#\25.11\exam\bin\Debug\net8.0\exam.runtimeconfig.json
+D:\Users\dando\Desktop\IT\C#\25.11\exam\bin\Debug\net8.0\exam.dll
+D:\Users\dando\Desktop\IT\C#\25.11\exam\bin\Debug\net8.0\exam.pdb
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.AssemblyInfoInputs.cache
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.AssemblyInfo.cs
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.csproj.CoreCompileInputs.cache
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.dll
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\refint\exam.dll
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.pdb
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\exam.genruntimeconfig.cache
+D:\Users\dando\Desktop\IT\C#\25.11\exam\obj\Debug\net8.0\ref\exam.dll
